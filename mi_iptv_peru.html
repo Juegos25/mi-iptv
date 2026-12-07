@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Mi IPTV</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--card:#172338;--accent:#20c997;--text:#f4f7fb;--muted:#aebbd0}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(160deg,#10233a,#090e18 65%);color:var(--text);font:16px system-ui,Arial,sans-serif}
+header{padding:30px 18px 22px;text-align:center;background:#101c2e}
+header .flag{font-size:30px}
+h1{margin:8px 0 4px;font-size:clamp(26px,5vw,38px)}
+header p{margin:0;color:var(--muted)}
+main{max-width:900px;margin:auto;padding:18px}
+.notice{padding:12px 14px;border:1px solid #35516d;background:#12243a;border-radius:14px;color:#dce8f6;font-size:14px;line-height:1.5}
+h2{font-size:20px;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid #293b54;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:9px;min-height:150px}
+.card h3{margin:0;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.4;flex:1}
+a.btn{display:block;text-align:center;text-decoration:none;background:var(--accent);color:#06251e;font-weight:700;padding:11px 14px;border-radius:10px}
+a.btn.secondary{background:#304966;color:#fff}
+.small{font-size:12px;color:var(--muted);line-height:1.5;margin-top:20px}
+footer{text-align:center;color:var(--muted);padding:22px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="flag">🇵🇪</div>
+  <h1>Mi IPTV</h1>
+  <p>Mi página personal de televisión y deportes</p>
+</header>
+<main>
+  <div class="notice"><strong>Importante:</strong> Esta página reúne accesos a sitios y señales oficiales. La disponibilidad puede variar por país, dispositivo y derechos de transmisión. Los eventos deportivos de pago requieren la suscripción correspondiente.</div>
+
+  <h2>📺 Canales peruanos</h2>
+  <section class="grid">
+    <article class="card"><h3>TV Perú</h3><p>Señal pública, noticias, cultura y transmisiones en vivo.</p><a class="btn" href="https://www.tvperu.gob.pe/play" target="_blank" rel="noopener">Ver TV Perú</a></article>
+    <article class="card"><h3>América TV</h3><p>Programación y señal en vivo de América TV en su plataforma oficial.</p><a class="btn" href="https://tvgo.americatv.com.pe/" target="_blank" rel="noopener">Abrir América TVGO</a></article>
+    <article class="card"><h3>Latina</h3><p>Señales en vivo, noticias y contenidos de Latina.</p><a class="btn" href="https://www.latina.pe/" target="_blank" rel="noopener">Abrir Latina</a></article>
+    <article class="card"><h3>Panamericana</h3><p>Señal en vivo gratuita desde su portal oficial.</p><a class="btn" href="https://panamericana.pe/tvenvivo/sd" target="_blank" rel="noopener">Ver Panamericana</a></article>
+    <article class="card"><h3>ATV</h3><p>Portal oficial y contenidos del canal.</p><a class="btn" href="https://www.atv.pe/envivo" target="_blank" rel="noopener">Abrir ATV</a></article>
+    <article class="card"><h3>Willax</h3><p>Noticias y programación del canal.</p><a class="btn" href="https://willax.pe/" target="_blank" rel="noopener">Abrir Willax</a></article>
+  </section>
+
+  <h2>⚽ Deportes</h2>
+  <section class="grid">
+    <article class="card"><h3>Latina Deportes</h3><p>Noticias y transmisiones deportivas que Latina tenga disponibles, incluido vóley.</p><a class="btn" href="https://www.latina.pe/" target="_blank" rel="noopener">Ver deportes</a></article>
+    <article class="card"><h3>TV Perú</h3><p>Eventos y cobertura deportiva disponibles en la señal pública.</p><a class="btn" href="https://www.tvperu.gob.pe/play" target="_blank" rel="noopener">Ver señal en vivo</a></article>
+    <article class="card"><h3>Movistar Deportes</h3><p>Programación deportiva oficial. La señal en vivo requiere contratar el servicio correspondiente.</p><a class="btn secondary" href="https://www.movistar.com.pe/hogar/tv/movistar-deporte" target="_blank" rel="noopener">Información oficial</a></article>
+    <article class="card"><h3>Fútbol peruano</h3><p>Consulta la programación y opciones oficiales para ver partidos.</p><a class="btn secondary" href="https://www.movistar.com.pe/futbol-peruano-en-vivo" target="_blank" rel="noopener">Ver información</a></article>
+  </section>
+
+  <h2>🎬 Películas y series</h2>
+  <section class="grid">
+    <article class="card"><h3>América TVGO</h3><p>Capítulos y programas disponibles en la plataforma oficial.</p><a class="btn" href="https://tvgo.americatv.com.pe/" target="_blank" rel="noopener">Explorar catálogo</a></article>
+    <article class="card"><h3>Latina</h3><p>Novelas, programas y videos publicados por el canal.</p><a class="btn" href="https://www.latina.pe/" target="_blank" rel="noopener">Explorar Latina</a></article>
+    <article class="card"><h3>Panamericana</h3><p>Programas, películas y contenidos disponibles en su web.</p><a class="btn" href="https://panamericana.pe/" target="_blank" rel="noopener">Explorar Panamericana</a></article>
+  </section>
+
+  <p class="small">Esta es una página de accesos directos: no aloja ni retransmite las señales. Para añadir nuevos canales, utiliza únicamente enlaces publicados por sus titulares o distribuidores autorizados. Puedes abrir este archivo en el navegador de tu celular; para verlo en el televisor, transfiere el archivo al TV o ábrelo desde un dispositivo conectado.</p>
+</main>
+<footer>Mi IPTV · Página personal</footer>
+</body>
+</html>
